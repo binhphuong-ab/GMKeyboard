@@ -7,7 +7,7 @@ Chỉ có **kiểu gõ VNI** và **bảng mã Unicode** (dựng sẵn). Không c
 - Viết bằng Swift thuần, build bằng SwiftPM. Chỉ cần **Command Line Tools**, không cần Xcode.
 - Yêu cầu macOS 13 trở lên.
 
-Viết lại từ đầu, lấy cảm hứng từ [xkey](https://github.com/xmannv/xkey) (MIT).
+Viết lại từ đầu, lấy cảm hứng từ [xkey](https://github.com/xmannv/xkey) (MIT). Phát hành theo [giấy phép MIT](LICENSE).
 
 ---
 
@@ -221,3 +221,10 @@ Sau khi đổi icon phải build và cài lại app, rồi có thể phải bậ
 - Nhớ bật/tắt tiếng Việt riêng cho từng app.
 - Chiến lược gửi ký tự riêng theo app (xem mục 5).
 - Ký mã bằng chứng chỉ cố định để không mất quyền Trợ năng sau mỗi lần build (xem mục 6).
+
+---
+
+## Giấy phép
+
+[MIT](LICENSE) © 2026 Nguyen Binh Phuong. Bạn được tự do dùng, sửa, phân phối lại, kể cả cho mục đích thương mại,
+miễn là giữ lại thông báo bản quyền và giấy phép.
